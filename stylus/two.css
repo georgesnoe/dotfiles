@@ -1,6 +1,5 @@
-/* GouvTG */
 *, body, text tspan, [contenteditable="true"] {
-    font-family: "Rubik" !important;
+    font-family: "AnthropicSans Text" !important;
 }
 
 code, pre, kbd, samp,
