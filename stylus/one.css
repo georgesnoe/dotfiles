@@ -1,6 +1,5 @@
-/* Notion, Github, WhatsApp, Telegram, Bing, YouTube, ChatGPT */
-*, body, #notion-app, [contenteditable="true"] {
-    font-family: "Rubik" !important;
+*, body, #notion-app, [contenteditable="true"], div::before {
+    font-family: "AnthropicSans Text" !important;
 }
 
 code, pre, kbd, samp,
@@ -21,4 +20,16 @@ i, i *,
 .notion-emoji,
 [style*="font-family: Apple Color Emoji"] {
     font-family: revert !important;
+}
+
+i.icon {
+    font-family: icons !important;
+}
+
+mat-icon, mat-icon::before {
+    font-family: "Luminous Symbols" !important;
+}
+
+[style*='"Google Symbols"'], [style*='"Google Symbols"']::before {
+    font-family: "Google Symbols" !important;
 }
